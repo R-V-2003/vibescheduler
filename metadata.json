@@ -1,0 +1,6 @@
+{
+  "name": "VibeScheduler",
+  "description": "An AI assistant that manages your Google Calendar by aligning tasks with your biological energy levels (chronotypes) and performing 'vibe checks' to avoid slumps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
